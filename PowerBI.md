@@ -14,6 +14,9 @@ For *designer*
 
 A stand-alone tool to build and share dashboards and reports.
 
+Related certs
+- [Power Platform App Maker](https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-100/)
+- [Power Platform Functional Consultant](https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-200/)
 
 # Books
 https://www.pmdaniu.com/storages/121111/1350d1d25d836f7412bc5086d5cae569-55554/5429sbhz7yvv.pdf
