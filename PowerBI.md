@@ -1,5 +1,5 @@
 # Pricing
-
+[Comparing Free, Pro and Premium](https://www.syskit.com/blog/power-bi-comparison-free-pro-premium/)
 
 ## Power BI Premium
 - Use your **dedicated capacity and hardware** rather than relying on Microsoft’s shared capacity. 
