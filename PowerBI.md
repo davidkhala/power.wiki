@@ -3,7 +3,7 @@
 
 ## Power BI Premium
 - Use your **dedicated capacity and hardware** rather than relying on Microsoft’s shared capacity. 
-- Not to purchase per-user licenses
+- Support capacity based licenses
 - **Larger storage**： up to 100 TB of data storage to share in Power BI
 - **Bigger datasets**: work with datasets up to 50 GB in size.
 - Free user sharing access: free users can consume shared dashboards.
