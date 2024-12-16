@@ -1,4 +1,4 @@
-# Pricing
+# [Pricing](https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing)
 [Comparing Free, Pro and Premium](https://www.syskit.com/blog/power-bi-comparison-free-pro-premium/)
 
 ## Power BI Premium
@@ -7,6 +7,9 @@
 - **Larger storage**： up to 100 TB of data storage to share in Power BI
 - **Bigger datasets**: work with datasets up to 50 GB in size.
 - Free user sharing access: free users can consume shared dashboards.
+
+## Power BI Premium Per User (PPU)
+[FAQ](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-per-user-faq)
 
 # Proudcts
 ## Power BI service (app.powerbi.com)
