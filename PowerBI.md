@@ -8,7 +8,7 @@
 - **Bigger datasets**: work with datasets up to 50 GB in size.
 - Free user sharing access: free users can consume shared dashboards.
 
-## Power BI Premium Per User (PPU)
+### License(classic): Power BI Premium Per User (PPU)
 [FAQ](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-per-user-faq)
 
 # Proudcts
