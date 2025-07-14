@@ -17,3 +17,7 @@ a logical container that bundle Agent, process, spreedsheet or app
 
 # Managed Environments
 **License**: All users in Managed Environments must have a Power Apps, Power Automate, or Dynamics 365 license with premium usage rights.
+- > Managed Environments for Power Platform requires Dataverse.
+- Power Platform Admin Center 目前并不支持通过界面直接Disable Managed Environment
+  - 文档错误：> Admins enable, disable, and edit Managed Environments in the Power Platform admin center.
+
