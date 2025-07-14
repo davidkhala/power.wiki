@@ -14,3 +14,6 @@ a logical container that bundle Agent, process, spreedsheet or app
 `Common Data Services Default Solution`
 - aka. Dataverse Default Solution. 专为Dataverse设计
 - **default**: it is `Prefered Solution`, storing outcoming new provisioned resource
+
+# Managed Environments
+**License**: All users in Managed Environments must have a Power Apps, Power Automate, or Dynamics 365 license with premium usage rights.
